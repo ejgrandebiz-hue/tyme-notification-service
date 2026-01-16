@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: tyme-notification-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/notification_db
+    username: username
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate.hibernate.format_sql: true
+    show-sql: true
+  threads:
+    virtual:
+      enabled: true
